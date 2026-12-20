@@ -1,0 +1,97 @@
+
+
+                                                             ::oM+M@@@@@@M@@:.+x++..+++:
+                                                       :+++++88++M@@MMM@@@+++@@MM@@@@@@@@+o:
+                                                    +..+8+MMM@@@M++++@MM+++8waaaww8MM@@@@@@@@+x
+                                                 ++++@@M@@@M@@@@@@Mw++M++ooaaw88M@MMMMM@@@M@@@M@+:
+                                              8+++@@@@M@MMMM@M@MMwoooo+ooooooooooaw8M@@@@@@M@M@@@@M@
+                                           :8++M@@M8waooooo++wM@@M@woo+=++=oooa8M@@@@M@@M@@@@M@@@@M@@:
+                                         :8++@@8aooooooo+..-...+@M@@M@M@@@@+++MwawM@M@@@M@@@@M@@@@M@@@M
+                                       :8+++waoooooooo=.:===::--+@@++++xo+@@@+++@@M8M@@@@@@@MMMMMM@@@@@@:
+                                      8+.aoooooooooo..-:....+@MM@@@@++:==:.+@MM@++@@MM@@@@@@MM@@@@@MM@@@@@:
+                                    88.+oooooooooo+....+@M@@M@@M@@@@@@+..==.+@@@@+++@@MM@M@@@@@@M@@M@@M@@@@@
+                                   88.ooooooooooo...+@@@@@@@@@@@@@@@M@M@+.-=.+M@M@M++@@@M@@@@@@@@@@@@M@M@M@M@
+                                 :8+=oooooooooo+..8@M88@MwM@@wM@@@@M@@M@@M++=.+M@@M@++@@M@@M@@M@@M@@M@@@@@@@@@:
+                                88.+oooooooooo++a8wooa8aa888ooM@MM@w@@MM@@@+.=.@@@@M@@+@@M@@@@@M@@@@@M@@@@@M@@@:
+                              :8+.ooooooooooo.+oaooooa+oaawoooaoo8MaM@MM@@@@@.:.@@@@@@@+@@@@@@@@@@@@@@@@@@@@@@@@@
+                             :8+=oooooooooo+.oooooooo+.ooaoooooooo8ww8ooa8MM@@..+@@@@M@@+@@M@@@@M@@@@MM@@@@M@@@@M:
+                            88++oooooooooo+=oooooooo+=ooooooooooooawoaooooaM@8Mo.@@@@@M@++@@M@@@@M@@M@@M@@@@M@@M@@:
+                           aa.ooooooooooo++ooooooooo.ooooooooooooooaooooooooMMwM+.@@@@@@@++@M@M@@@@@@@@M@M@M@M@@@@@:
+                          ao.ooooo+.oooo++ooooooooo.oooooooooooooooooooooooooMww@++@@M@@M@+@@@@M@@@@@@M@@M@@@M@@M@@@:
+                         ao.oooooo%@+oo++ooooooooo.+oooooooooooooooooooooooooo8o8M.@@@@@@MM+@@@@@@MM@@@@@@@MM@@@@@@@M
+                        a+.oooooo%@@.o++ooooooooo++oooooooooooooooooooooooooooaaoMM.@@@@@@@++@@@@MMMM@@@@@@@@@@@@MMMM@
+                       :++oooooo%@@@%o+oooooooooo+ooooooooooooooooooooooooooooooooM+8@M@@@M@+@M@@@M@@@@M@@@M@@@M@@@M@@@
+                       a.oooooo%@@@@@+oooooooooo++ooooooooooooooooooooooooooooooooa@=@M@@@@M@+@@M@@@@M@M@@@@M@@@@M@@@@M@
+                      a.+ooooo%@@@@@@.ooooooooo+-oooooooooooooooooooooooooooooooooowxa@@M@M@@++M@@@@M@@@@M@M@@@@M@@@@M@M:
+                     a.+.%%%@@@@@@@@@%.+ooooooo-oooooooooooooooooooooooooooooooooooo8+8@M@@@@M+@@M@@@M@@@M@@@M@@@@M@@@M@@
+                    a=.%@@@@@@@@@@@@@@@@@@@%%.++oooooooooooooooooooxaoooooooooooooooa+a@MM@MMM++@@@@@@@@@@@MMMM@@@@@@@@@@+
+                    ++o.@@@@@@@@@@@@@@@@@@@@@%.oooooooooooooooooooa+oooooxaoooooooooo+o8@a@@@MM+@@@@@MM@@@@@@@MM@@@@@@@MM@
+                   +-ooo%@@@@@@@@@@@@@@@@@%%+++oooooooooooooooooooo+oooooxoooooooooooo-a@oM@@M@+M@@@M@@M@@@M@@M@@@M@@M@@@@=
+                  a+ooooo%@@@@@@@@@@@@@@%%ooo-aooooooooooooooooooo+oooooaxoooooooooooo:oMaa@@M@M+M@@@@@@@@@@M@M@M@@@@@@@@M+
+                 :+ooooooo%@@@@@@@@@@@%%+oooo+oooooooooooooooooooo:oooooaxoooooooooooo+awao@@@@@+@@M@@M@@@@M@@M@@M@@@@@@@MM:
+                 ++ooooooo%@@@@@@@@@@@+ooooo+ooooooooooooooooooooo:ooooooxoooooooooooo=oawo8@@M@+@@MM@@@@M@@@@M@@@@MM@@@@M@w
+                :-ooooooo+@@@@@@@@@@@@+oooxo=ooooooooooooooooooooo:oooooooooooooooooooo-oaoa@M@@@+@@@@@@@@MMMMMMMMMMMMMMMMMw
+                :ooooooxo%@@@@@@%@@@@@.ooooo:ooooooooooooooooooooo-oooooxoooooooooooooa+oooo@w@@@+@@@@@MM@@@@MM@@@@MM@@@@MM+:
+               :+oooooxo+@@@@%%+o%%@@@.ooxo+oooooooooooooooooooooo+oooooxoooooooooooooa+ooooMwMM@+M@@M@@M@@M@@@@@@@@@@@@@@@@+
+               -aooooooo%@@%.+oooo+%@@%ooo+=aooooooooooooaooooooooo+ooooxoooooooooooooa-oooo8w8@M+M@M@M@M@M@@@@@@@@@@@@@@@@@+
+              :+ooooooo+%%+oooxooooo.%%ax+++aaaaaaaaaaaaaaxaaaaaoox-oooo+oooooooooooooo:oooowwa@@+M@@M@@M@@@@@@M@@M@@M@@M@@@+
+              :oooooxoooooooooooooo.++.+o+8=aaaaaaaaaaaaao+aaaaaaa+=aaoo+oooooooooooooo:ooooawa@MM+@@@@@MM@@@@@MM@@@@@@MM@@@+M
+              +ooooxoooooooooxaaoo++aaa++o8=aaoaaaaaaaaaaa-aaaaaaa++aaaaoooooaaoooooooo:oooooao@@@+@@MMMMMM@@@@@@@@@@@@@@@@@@+
+             .aoooxoooooooooa+oooa+=aa+++88=aaxaaaaaaaaaaa++aaaaaa+++aaao=aaooooooooooo:oooooaoM@@+M@@@@M@@@@M@@@M@@@@M@@@MM@+
+             +ooo++ooooooooo=.oaa+8+aa==888=oo=oooooooooooo=oooooo=8+aaaa.aaaaaoooooooa:oooooooM@@wM@@@@M@@@@M@@M@M@@M@@@@M@@+
+             aooo.aoooaooooo.oaao+++oo.:=..+oo.oooooooooooo+oooooo=8++ooo++aaaaaooooooa+ooooooo8@MwM@@@@MMMM@@@M@M@@@@M@M@@@@w
+            +ooo++ooooaxoooa.oaa..++o+.888o.oo.ooooooooooooo=ooooo=88=ooo=+aaaaaaoooooa+ooooooo8M@w@M@@@M8@MM@@@@@@M@@@M@@@M@+
+            oooo+ooooooxoooo.oaa=88+o.+8888++o++oooooooooooo++oooo=oo=ooo+++aaaaaaooooo:ooooooo8@@+@@@MMMa@M@@@@@@MMM@@@@@@@@+:
+            aoo==aooxaoxaoo.-+a=+88+o.888888+o++oo+oooooooo+8=oooo==..=oo+..oaaaaaaoooo=ooooooo8@@+M@@@@M+MM@@@@@@@MMM@@@@@@@@:
+            ooo--aooxooxooo:+:a=88.+o+8+o888+oo=+o++oo=oooo+88+ooo=888++oo=8=ooaaaoaoo=oooooooo8@Mxo@M@@Mx@@8@@@M@@@M@@M@@@M@@:
+           :oo+o-ooaxoooooa.++a=888.+.+....+o+o+=oo.ooo=ooo+88++oo+8888+oo=8++ooaaaaao-aooooooo8@@+o8@M@8+@@8M@M@@@@@@M@M@@@@@a
+           :oa-a+ooooooaxaa.+-o.88+.+.....+=++o=++o+.oo++oo+888++oo+8888+o+88=++oaaaaa+aooooooo88@-o+M@@8-M@8M@@@@M@@@@M@@M@@@+
+           ao++a+oo+oooooaa.+=:=8+.@%.......@++++=+o.=oo++oo=888++o=8888++o+88++=+aaaa+oooooooo88++oo@@Mw+M@8@@@@M@@@@M@@@MM@@+
+           oo:aa:oo+aoooxao@%=:=@@@@::+....:%%++=8++o..+o++o+8888++o.++++==+888++=+aao=oooooooo88xoxo+@@wo+@8@@@@@@@@@@@@@@@@@w
+           oo.aa:oo:ooooxoo@%==.%@@%ww-..::.%@%@++8++o.++o++o=8888o++++=+==+.+88+++=o=oooooooooM8+aoo+@@ao+@8@@@MM@@@@@MM@@@@@w
+           o=+:a-oo+=oooo+o@@@@@.@@.w8.@@@@@o.@.=+888++++=+++=+88+@@%........==++++++-aaoooooooM8=oox++@+ox@M@@M@@M@@M@@@@@@@@w
+           o.:  +oa:.oooo+o@@===.+%.8w%@@@@@@@.%++88888o+o8+++++o.@@@%:..........+++++aaooooooo@8+o++a+@+ox@@M@@@@@@@@@@@@@@@Mw
+           a+    oa..oooo++@@===.+@.w8:@@@@%@@:=:@@@@@@.o8.88888.%@+w8+...........++.+aaooooooo8++oo.o+M+o+@@M@@M@@M@@M@@M@@M@w
+           o:    oa.x.oooa+%@.==-=o@w8%@@@@@@@@8=@@@@@@@@@@8888++888w8:%%@@%M%....%..aaaooooooa8+aoo++++oo+@MM@@@@@M@@@@@MM@@@8
+           ++     a.x.oooa+.@%==o.8@@ww@@@@@@@+8@@88888=@@@888888888ww.@@@@%%@@..%@@.aaaooooooa8.@=++.++xo+@@@@@@@@MMMMMMMMMMM+
+           .:     :.xx.ooaa.%@+.o+88++o+=+o+888+@+888888+@@888888888ww:@@@@@@@@%=%@@oaoaoooooow+@+8++8+-xox@@@@M@@@@M@@@@M@@@@+
+           +       .xx++ooao.@%.o.88oo8++888888@@88888888@@88888888888@@@@@@@@@%+@@.aaxaoooooo8+88.+++8.xox@M@@@@M@@M@@@@M@@M@+
+           -       .-xx.ooaa+.@%+.o88888888888@@+88888888@@+8888888888+@@@@@@@@:@@.oao+aooooooM+88888+8+xoo@@@@@M@M@@@@@@M@M@MwM
+           .       :.xxx.ooaa..@@%@@@======@@%@+888888888+@@+88888888o+=@x@@@@.%=o=aa+oaoooooo+++++++888oo+@@MM@@M@@@M@@@@@@M@+M
+           =        .xxx++oaaa.+ox..@@@@@@@=+8888888888888+@@+88888888888+oa@@a88=oaa+aaoooooa+8++88=88xooM@@8M@@@@@@@MMM@@@@@+8
+                    .xxxx+.aaaa.xx=888888888888888888888888+@@@+888888888888++88++oaoxaaoooooa+888.88+8+o=M@@wMMM@@@@@@@@@@MMM@+
+                    .xxxxx..+aaa.+=888888888888+8888888888888@@@@.+88888888oo+8+.ooaxoaaooooo=88888+88++o-M@@+M@@@M@@@M@@@M@@@M+
+                    .-xxxx.+.=+aa+.888888888888o88888888888888+@@@@@@@@@@@@@@@@@ooa++aaaoooo+=8888++8++oo+@@@wM@@@@@@M@@@@M@M@@x
+                    x.xxxx+-++.++xooo888888888888888888888888888888+@@@@@@@@@@.ooo++oaaooooo-888+.+8+.ooo+@@@+M@@@@M@@@@M@@@@M@+
+                    :.xxxxx.++.xxo.o+8888888888888888888888888888888888888888.oo++88aaooooo++88+8888.oooa+M@@+M@@@@M@@@M@@@@M@@+:
+                    :..xx+x.=+.xxx.8888888888888888888888888888888888888888+=oo.+88oaaooooo+888888+.ooooo+@@+M@MMMM@@@@@@@@@@@@@+
+                    .x.xx=xx.+.xxxx.88888888888888888888888888888888888888+++++8888oaooooo++8888+++=oooooM@@+M@@@@@@MM@@@@@@MM@@+
+                   o.x.xx-xx+..xxxx++888888888-8888888888888888888888888o++.+888888aaooooo=888..+x=oooooo@M@+M@@@M@@M@@@@@@M@@M@+
+                  a.xx++xx-xx..xxxxx.+888888888---o88888888888888888888++=+8888888oaooooo.=+=+xxxx+oooooa@@@+w@@@@M@M@M@M@M@@@@@+
+                 :a.xxx.xx+xxx.xxxxxx.8888888888888oo-=--o-8888888888++++888888888oooaoo+.xxxxxxx++ooooo8M@++o@M@@@@@@@M@@M@@M@@M=
+                 a.+xxx.+x+.xx+.xxxxxx.+888888888888888888888888888o+o888888888+++aoaooo.xxxxxxxx.oooooo@@M+oo8MM@@@@M@@@@@M@@@@@+
+                a+.xxxxx.xx..xx+.xxxxxx.+888888888888888888888888888888888888++8+oooooo++xxxxxxx.+ooooo8@@++ooo@@@@@@@@@@@@@@@@@@+
+               aa.xxxxxx.xx+..xx..xxxxxx++88888888888888888888888888888888+++888+aooooa.xxxxxxxx.oooooaM@+.ooooM@@M@@@@MM@@@@M@@@@:
+              aa.+xxxxxx+-xx.+.+x+.xxxxxx+=+888888888888888888888888888++++8888o+ooooo-+xxxxxxx.ooooooM+o+=ooooaM@@@@@@@@@@M@@M@@M+
+             aa+.xxxxxxx..xxx.x++x+.xxxxxxx++88888888888888888888888+==+8888888+aoooo+++xxxxxx.+oooo+++8M=oooooo+M@M@M@@@@@@@@@@@@+
+            aao.xxxxxxx.-x.xx++x+.++.xxxxxxx+.8888888888888888888+.++8888888888+oooo+.8:xxxxx++ooo+++M88++oooooo+@@M@@M@@@@@@M@@M@@:
+            aa.xxxxxx+.a+x++xx.xxx++=++xxxxxx+.888888888888888++.+888888888888+ooooo.88.xxxx+.o++++8888+.oooooooo+M@@@@@@MM@@@@@@MMx
+           aa.+xxxxx.=aa+xx.+xx.xxxx+=--+xxxxx+=+88888888++++=+888888888888888+oooo.+88=-%%..+++888888++ooooooooo+@@@@MMMMM@@@@@@@@+
+          aa.+xxxxx.+aaa.xxx.+xx.xxxxxxxxxxxxxxx.......++.8888888888888888888=oooo.+8o.%%%%.888888888++oooooooooo++@MM@@@M@@@M@@@@M@+
+         aa++xxxx+.aaaaa+xxxx.+x+.xxxxxxxxxxxxxxxxxxxxxxxx.88888888888888888o+ooo+++@%%%%+888888888M++oooooooooooo+@M@@@@M@@@@M@@@@M+
+        aaa.xxxx++aaaaaa.xxxxx.+x+.xxxxxxxxxxxxxxxxxxxxxxx++8888888888888888=ooo+.@%%%%+8888888888+@+ooooooooooooo++M@@@@M@M@@@@M@@@@:
+       aao.+xx+-+aaaaaao.xxxxxx.+x+.+xxxxxxxxxxxxxxxxxxxxxx.888888888888888++oo+%%%%@+888888888+@@@@@@+oooooooooooo++M@@@M@@@M@@@M@@@+
+      aaa.xxx++aaaaaaaa.+xxxxxxx+.+x.+xxxxxxxxxxxxxxxxxxxxx.+88888888888888+oo+%%%.8888888888.@@@@@@@@@@+ooooooooooo++MMM@@@@@@@@@@@MM+
+     aaa.xxx.+aaaaaaaaa.xxxxxxxxxx+:+++xxxxxxxxx.xxxxxxxxxxx.8888888888888++oo%%%+88888888=@@@@@@@@@@@@@@@+oooooooooo.@@@@MM@@@@@@@@MM+
+    aaa.+xx.oaaaaaaaaaa.xxxxxxxxxxxx=-.+xx+xxxxx.xxxxxxxxxxx.8888888888888+oo%%+8888888+@@@@@@@@@@@@@@@@@@@=oooooooooo.@@@M@@M@@@M@@@M@+
+   aao.+x+-oaaaaaaaaaa+.xxxxxxxxxxxxxx+=--.xxxxx.+xxxxxxxxx-%+88888888888=++..888888+@%@@@@@@@@@@@@@@@@@@@@@@+oooooooo++@@@@M@M@M@@@@@@M
+  aao.xx.+aaaaaaaaaaaa.xxxxxxxxxxxx+xxxxxx++xxxx-.xxxxxxx+%%%.8888888888..o.+88888+%%%@@@@@@@@@@@@@@@@@@@@@@@@@oooooooo++@@M@@@@M@@M@@@@+
+ aao.x+.oaaaaaaaaaaaaa.xxxxxxxxxxxx:xxxxxxx.xxxx..+xxxxx+%%%%%888888888..o.+8888+%%%%@@@@@@@@.M@@@@M@+@%@@@@@@@@+ooooooo++@@M@@@@MM@@@MM@:
+aaa.x++aaaaaaaaaaaaaa+.xxxxxxxxxxx.+xxxx-xx.+xxx.a.+xxx.%%%%%%88888888%%+.88888@%%%%@@@@@@+@@@@@@MMMMMMM.@%@@8@@8+ooooooo++@@@@@@@@@@@@@@@
+a+.+.+aaaaaaaaaaaaaaa.xxxxxxxxxxx+.xxxxx-xxx.+xx.aa=++.%%%%%%%+88888=%%.x8888x.%%%%@@@@@+@@MM@@@@@M@@@@@MM+@@@@@@@.+oooooo++M@@@@@MM@@@@MM
++...aaaaaaaaaaaaaaaao.xxxxxxxxxxx.-xxxxx.xxx+.xx.aaaa.%%%%%%%.+8888.%%.+8888..%%%%@@@@+@@M@@M@@M@@M@@M@@M@@M.%@%@@@@.+ooooo+.@@@@@@@@@@@@@
+.++aaaaaaaaaaaaaaaaa.xxxxxxxxxxx.+.xxxxx.-xxx..xx+ao%%%%%%%%88+888.%%.+888M.%%%%%@@@+@@@@@@@@@@@@@@@@@M@M@M@M@@@@@@8@.++ooooo+M@M@M@M@M@M@
+.+aaaaaaaaaaaaaaaaaa.xxxxxxxxxx++a.xxxxx..xxxx..+-.%%%%%%%.888+88%%%.+8888.%%%%%@@@@@M@@M8x++aM@@M@@@@@@@@@M@@M@@@@@@8++.+oooo+@@M@@M@@M@@
+oaaaaaaaaaaaaaaaaaa.+xxxxxxxxx+.aa.xxxxx.+.xxx+=.%%%%%%%%=8888o+%%%%+888+-%%%%%@@+MM@@@@a++++++aM@@@@@@M@@@@@@M@+@@@@@@o+@++++++@@MM@@@@@M
+aaaaaaaaaaaaaaaaaao.xxxxxxxxx+.aa++xxxxx:a+.x.%%%%%%%%%%+88888+%%%%+888+%%%%%%%@M@@@@@@x++++++++xM@@@@@@@@MMMMMMM+@@@@@@@.@@@+++oM@@@@@@@@
+aaaaaaaaaaaaaaaaaa.xxxxxxxxxx.aaa.xxxxxx:ao.%%%%%%%%%%%+888888%%%%+8888%%%%%%%%@@M@@@Mx+++++++++++8@M@@@@M@@o+xM@@.@@@@@@@.+M@@@+++@@@M@@@
